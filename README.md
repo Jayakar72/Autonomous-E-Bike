@@ -52,9 +52,12 @@ scripts/   -> convenience run scripts
 ```
 
 ## Hardware stack
+<div align="center">
 <image src="assets/ebike.png" width="400">
-- Raspberry Pi (vehicle controller) / Jetson orin(optional)
-- Pixhawk (heading via DroneKit)
+</div>
+  
+- Raspberry Pi (vehicle controller) / Jetson Orin (optional)
+- Pixhawk (heading via DroneKit) & Cube compass
 - GNSS receiver (TOP608BT rtk) / GNSS hexagon
 - RTK corrections pipeline (RTKLIB / NTRIP)
-- Servo for steering, hub motor for drive
+- Servo for steering, hub motor(inbuilt) for drive
