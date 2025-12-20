@@ -1,4 +1,0 @@
-network={
-        ssid="TiHAN"
-        psk=235cfc90e7374f194073c735d821ec311202cbf21563b7a852b8215558ba0d5e
-}
