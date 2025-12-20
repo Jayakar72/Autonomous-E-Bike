@@ -176,7 +176,9 @@ Now you can run a simple PPC simulation using the command (Make sure to place th
 python ebikeppc.py
 ```
 Sample simulation to understand the PPC control. You can experiment with this, develop your own steering logic to ur desired vehicle.
+<div align = "center">
 <p float="center">
-  <img src="assets/PPC1.gif" width="70%" />
+  <img src="assets/PPC1.gif" width="90%" />
 </p>
+</div>
 
