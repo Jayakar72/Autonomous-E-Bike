@@ -75,3 +75,5 @@ This is the topology of setting up the RTK caster and client using NTRIP.
 <div align="center">
 <image src="assets/top.png" width="400">
 </div>
+  
+By this setup i got 3D/GNSS/RTK Fixed position and under 10cm accuracy of Glt SS. Below is the result of achieving it using an open-source GPS client called PyGPSClient.
