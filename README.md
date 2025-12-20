@@ -63,7 +63,7 @@ scripts/   -> convenience run scripts
 - RTK corrections pipeline (RTKLIB / NTRIP)
 - Servo for steering, hub motor(inbuilt) for drive
 
-## GHSS & RTK corrections (how i reached ~10 cm positioning)
+## GNSS & RTK corrections (how i reached ~10 cm positioning)
 <div align="center">
 <image src="assets/rtk.png" width="400">
 </div>
@@ -76,4 +76,7 @@ This is the topology of setting up the RTK caster and client using NTRIP.
 <image src="assets/top.png" width="400">
 </div>
   
-By this setup i got 3D/GNSS/RTK Fixed position and under 10cm accuracy of Glt SS. Below is the result of achieving it using an open-source GPS client called PyGPSClient.
+By this setup i got 3D/GNSS/RTK Fixed position and under 10cm accuracy. Below is the result of GNSS accuracy using an open-source GPS client called PyGPSClient.
+<div align="center">
+<image src="assets/rtkfixed.png" width="300">
+</div>
