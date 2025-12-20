@@ -80,6 +80,14 @@ This is the topology of setting up the RTK caster and client using NTRIP.
 <div align="center">
 <image src="assets/rtkfixed.png" width="300">
 </div>
+  
+GNSS Accuracy with and without RTK Corrections
+| Mode | Positional Error (m) |
+| --- | --- |
+| without RTK | 1.5 |
+| with RTK | 0.1 ~ 10cm |
+
+we use ntrip client to connect to the nearest rtk base station(525km) from the gnss - RTK fix
 
 ### Setting up the environment
 
@@ -103,15 +111,19 @@ Configure the serial port first - Keep the baudrate 384000bps and byte size 8 an
 <image src="assets/rtkfinal.png" width="400">
 </div>
 
-Configure the Output port now make sure to select the NTRIP server - becase we are passing the corrections through a server. Keep the Ntrip caster address. first you need to register and then create the server address through rtk2go website - [rtk2go](http://rtk2go.com/).
+Configure the Output port now, make sure to select the NTRIP server - becase we are passing the corrections through a server. Keep the Ntrip caster address. first you need to register and then create the server address through rtk2go website - [rtk2go](http://rtk2go.com/).
 
-**Click on ok and then make sure tht system is connected to mobile network hotspot - Usually the corrections from RTK base is sent via mobile networks like 1G/2G/3G/4G and 5G .**
+**Click on ok and then make sure that the system is connected to a mobile network hotspot - Usually the corrections from RTK base are sent via mobile networks like 1G/2G/3G/4G and 5G .**
 
-5. After configuration, make sure to press start to stream the data or corrections from the base station, and the following 2 input and outputs should turn green.
+5. After configuration, make sure to press start to stream the data or corrections from the base station, and the following 2 inputs and outputs should turn green.
 
 <div align="center">
 <image src="assets/rtk6.png" width="400">
 </div> 
 Setting up the RTK radio and receiving the corrections to  a server ip is done (caster side)
 
-Now to receive the corrections to the GNSS which is mounted on the ebike please refer to the following link - [NTRIP Mobile app](https://gpswebshop.com/blogs/tech-support-by-platform-android/bluetooth-rtk-gnss-receiver-ntrip-setup-android?srsltid=AfmBOooE9L5b33Dvaf0Wy1y86ZYxPQspm8wlEr-8if6LrVue2IxIRdp3). Our TOP608BT GNSS receiver is euqipped with bluetooth you can receive or communicate data with the gnss via a phone too!!.
+Now to receive the corrections to the GNSS which is mounted on the ebike, please refer to the following link - [NTRIP Mobile app](https://gpswebshop.com/blogs/tech-support-by-platform-android/bluetooth-rtk-gnss-receiver-ntrip-setup-android?srsltid=AfmBOooE9L5b33Dvaf0Wy1y86ZYxPQspm8wlEr-8if6LrVue2IxIRdp3).
+
+Our TOP608BT GNSS receiver is equipped with bluetooth, you can receive or communicate data with the GNSS via a phone too!!.
+
+
