@@ -69,7 +69,7 @@ scripts/   -> convenience run scripts
 </div>
 I used a high precision GNSS called TOP608T for localizing the bike and used a base station which is set up in the campus and passed the corrections via a server using ntrip configuration, as shown in the above processflow.
 
-You can look at how to set up a base station and RTK caster & client using Bluetooth/ wifi/ serial I/O - [here](https://gpswebshop.com/products/top608bt-high-precision-usb-bluetooth-gnss-receiver-centimeter-level-accuracy-multi-band-rtk?srsltid=AfmBOooN-4NEvdc06ASYRIHDbp0puUwijFn9zSwfjZY06WSDWUgqX99_)
+You can look at how to set up a base station and RTK caster & client using Bluetooth/ wifi/ serial I/O & TOP609BT GNSS receiver - [here](https://gpswebshop.com/products/top608bt-high-precision-usb-bluetooth-gnss-receiver-centimeter-level-accuracy-multi-band-rtk?srsltid=AfmBOooN-4NEvdc06ASYRIHDbp0puUwijFn9zSwfjZY06WSDWUgqX99_)
 
 This is the topology of setting up the RTK caster and client using NTRIP.
 <div align="center">
@@ -80,3 +80,12 @@ This is the topology of setting up the RTK caster and client using NTRIP.
 <div align="center">
 <image src="assets/rtkfixed.png" width="300">
 </div>
+
+### Setting up the environment
+
+Requirements:
+
+- 2 systems - 1 compatable with windows and another with VNC in it
+- RTK telemetry radio - [here](https://www.satel.com/support-and-services/discontinued-products/satel-compact-proof/)
+- GNSS receiver - TOP608BT as we saw in the above section
+
