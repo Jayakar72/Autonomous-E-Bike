@@ -55,9 +55,14 @@ scripts/   -> convenience run scripts
 <div align="center">
 <image src="assets/ebike.png" width="400">
 </div>
-  
+- Need an E-Bike ;) or any buggy 
 - Raspberry Pi (vehicle controller) / Jetson Orin (optional)
 - Pixhawk (heading via DroneKit) & Cube compass
 - GNSS receiver (TOP608BT rtk) / GNSS hexagon
 - RTK corrections pipeline (RTKLIB / NTRIP)
 - Servo for steering, hub motor(inbuilt) for drive
+
+## GHSS & RTK corrections (how i reached ~10 cm positioning)
+<div align="center">
+<image src="assets/rtk.png" width="700">
+</div>
