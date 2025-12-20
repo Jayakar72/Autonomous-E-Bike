@@ -84,8 +84,19 @@ This is the topology of setting up the RTK caster and client using NTRIP.
 ### Setting up the environment
 
 Requirements:
-
 - 2 systems - 1 compatable with windows and another with VNC in it
 - RTK telemetry radio - [here](https://www.satel.com/support-and-services/discontinued-products/satel-compact-proof/)
 - GNSS receiver - TOP608BT as we saw in the above section
+
+Step wise Integration and Implementation :
+1. Installation of RTK lib in Windows system from the following link - [https://www.rtklib.com/](https://www.rtklib.com/)
+2. follow the connections and setting up the casters and clients connections as per the processflow given above.
+3. Setting up the rtk radio - Long press the power button on rtk radio till u get a sattellite address - connecting the usb to the windows system ( This connection is default to base station).
+4. Open the application RTK Lib and open the strsvr application, which will look like this - make sure to configure the serial input (0) and output (1) as shown in the images.
+<div align="center">
+<image src="assets/rtkstart.png" width="300">
+</div>
+  
+onfigure the serial port first - Keep the baudrate 384000bps and byte size 8 and press ok to save the configuration
+
 
