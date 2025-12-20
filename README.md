@@ -64,5 +64,5 @@ scripts/   -> convenience run scripts
 
 ## GHSS & RTK corrections (how i reached ~10 cm positioning)
 <div align="center">
-<image src="assets/rtk.png" width="700">
+<image src="assets/rtk.png" width="400">
 </div>
