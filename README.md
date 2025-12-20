@@ -55,6 +55,7 @@ scripts/   -> convenience run scripts
 <div align="center">
 <image src="assets/ebike.png" width="400">
 </div>
+
 - Need an E-Bike ;) or any buggy 
 - Raspberry Pi (vehicle controller) / Jetson Orin (optional)
 - Pixhawk (heading via DroneKit) & Cube compass
@@ -66,3 +67,6 @@ scripts/   -> convenience run scripts
 <div align="center">
 <image src="assets/rtk.png" width="400">
 </div>
+I used a high precision GNSS called TOP608T for localizing the bike and used a base station which is set up in the campus and passed the corrections via a server using ntrip configuration, as shown in the above processflow.
+
+You can look at how to set up a base station and RTK caster & client using Bluetooth/ wifi/ serial I/O - [here](https://gpswebshop.com/products/top608bt-high-precision-usb-bluetooth-gnss-receiver-centimeter-level-accuracy-multi-band-rtk?srsltid=AfmBOooN-4NEvdc06ASYRIHDbp0puUwijFn9zSwfjZY06WSDWUgqX99_)
