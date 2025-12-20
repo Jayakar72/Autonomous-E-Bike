@@ -94,9 +94,24 @@ Step wise Integration and Implementation :
 3. Setting up the rtk radio - Long press the power button on rtk radio till u get a sattellite address - connecting the usb to the windows system ( This connection is default to base station).
 4. Open the application RTK Lib and open the strsvr application, which will look like this - make sure to configure the serial input (0) and output (1) as shown in the images.
 <div align="center">
-<image src="assets/rtkstart.png" width="300">
+<image src="assets/rtkstart.png" width="400">
 </div>
   
-onfigure the serial port first - Keep the baudrate 384000bps and byte size 8 and press ok to save the configuration
+Configure the serial port first - Keep the baudrate 384000bps and byte size 8 and press ok to save the configuration
 
+<div align="center">
+<image src="assets/rtkfinal.png" width="400">
+</div>
 
+Configure the Output port now make sure to select the NTRIP server - becase we are passing the corrections through a server. Keep the Ntrip caster address. first you need to register and then create the server address through rtk2go website - [rtk2go](http://rtk2go.com/).
+
+**Click on ok and then make sure tht system is connected to mobile network hotspot - Usually the corrections from RTK base is sent via mobile networks like 1G/2G/3G/4G and 5G .**
+
+5. After configuration, make sure to press start to stream the data or corrections from the base station, and the following 2 input and outputs should turn green.
+
+<div align="center">
+<image src="assets/rtk6.png" width="400">
+</div> 
+Setting up the RTK radio and receiving the corrections to  a server ip is done (caster side)
+
+Now to receive the corrections to the GNSS which is mounted on the ebike please refer to the following link - [NTRIP Mobile app](https://gpswebshop.com/blogs/tech-support-by-platform-android/bluetooth-rtk-gnss-receiver-ntrip-setup-android?srsltid=AfmBOooE9L5b33Dvaf0Wy1y86ZYxPQspm8wlEr-8if6LrVue2IxIRdp3). Our TOP608BT GNSS receiver is euqipped with bluetooth you can receive or communicate data with the gnss via a phone too!!.
