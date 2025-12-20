@@ -1,4 +1,4 @@
-# Autonomous-E-Bike
+# AutoBike
 <i> a fully autonomous Electric bike navigation integrated with navigation-aided sensors and control logic </i>
 <p float="center">
   <img src="src/assets/demo.gif" width="98%" />
