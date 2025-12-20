@@ -127,7 +127,7 @@ Now to receive the corrections to the GNSS which is mounted on the ebike, please
 Our TOP608BT GNSS receiver is equipped with bluetooth, you can receive or communicate data with the GNSS via a phone too!!.
 
 ## E-Bike Navigation
-### A Algortithm (path planner) *
+### A Algorithm (path planner) *
 A* is a graph-based pathfinding algorithm used for computing the optimal route from the start to the destination. It combines Dijkstra's algorithm (which ensures the shortest path) with heuristics for faster computations.
 
 How it Works:
@@ -136,14 +136,14 @@ How it Works:
 -	h(n): The heuristic estimate of the cost from the current node to the goal.
 -	The total cost, f(n) = g(n) + h(n), determines the priority of exploration.
 
-You can undersatnd more about the how i implemented A* in the following file `src\f3_astr.py`.
+You can understand more about how I implemented A* in the following file `src\f3_astr.py`.
 
 ### Pure Pursuit control (Path follower)
 so for the PPC, it's a geometric algorithm that calculated a steering angleo to follow a path by considering a "lookahead point" on the trajectory.
 
-For us the steering angle is a servo motor where 0° tends to left and 180° tends to right and 90° is where the steering is straight. This is a simple steering parameters.
+For us, the steering angle is a servo motor where 0° tends to left and 180° tends to right and 90° is where the steering is straight. This is a simple steering parameters.
 
-You can undersatnd more about the how i implemented PPC in the following file `src\rtkcode.py`.
+You can understand more about how I implemented PPC in the following file `src\rtkcode.py`.
 
 ### Key functions implemented
 
@@ -151,11 +151,11 @@ You can undersatnd more about the how i implemented PPC in the following file `s
 | --- | --- | --- |
 | `get_heading_distance()` | Calculates the heading and distance between the current position (GNSS data) and the next waypoint.| - Heading: Uses the inverse tangent of the relative coordinates. - Distance: Calculated using the Haversine formula for geodesic distances. |
 | `heading_nav()` | Computes the required steering angle based on the vehicle’s current heading and the target waypoint. | Steering adjustments to align the bike with the desired trajectory |
-| `goto()` |Manages movement between waypoints by adjusting steering and speed based on Pure Pursuit princciples.| Combines A* for path planning and Pure Pursuit for real-time path-following |
+| `goto()` |Manages movement between waypoints by adjusting steering and speed based on Pure Pursuit principles.| Combines A* for path planning and Pure Pursuit for real-time path-following |
 
 ## Ready to use simulation of ppc
 
-This is a simulation code before testing on the ebike/ vehicle to test the logic of the pure pursuit controller. follow the steps to see an visual ppc simulation of your desired path.
+This is a simulation code before testing on the ebike/ vehicle to test the logic of the pure pursuit controller. Follow the steps to see a visual ppc simulation of your desired path.
 
 ### Requirements 
 Install the requirements using `pip`:
@@ -166,6 +166,17 @@ pip install -r requirements.txt
 ### Waypoints
 You can modify the waypoints or collect new waypoints using this command 
 ```
-python src\
+python data\gnss_waypoints.py 
 ```
+This collects you waypoints as [latitudes, Longitudes] in a .txt file.
+
+### 
+Now you can run a simple PPC simulation using the below command (Make sure to place the collected waypoints in the file): 
+```
+python ebikeppc.py
+```
+Sample simulation to understand the PPC control. You can experiment with this, develop your own steering logic to ur desired vehicle.
+<p float="center">
+  <img src="assets/demo.gif" width="98%" />
+</p>
 
