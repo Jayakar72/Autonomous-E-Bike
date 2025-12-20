@@ -6,6 +6,46 @@
 
 <h4>This project was made as research for implementing quad-based autonomous bikes in the campus at IIT Hyderabad (TiHAN). This research is part of a smart autonomous campus.</h4>
 
-# Introduction
+## Introduction
+This project implements a GNSS-based autonomous navigation stack for an E-Bike using:
+- **RTK-enhanced GNSS** (NTRIP corrections) for centimeter-level localization
+- **A\*** for waypoint graph path planning
+- **Pure Pursuit–style steering** for waypoint following
+- A practical workflow to **manually collect waypoints**, adjust spacing, and run fully autonomous waypoint navigation.
 
+> ⚠️ Safety: This repo controls a real vehicle (steering + throttle). Test only in controlled environments, at low speed, with an emergency stop.
 
+---
+
+## Key capabilities
+- Manual waypoint collection & validation
+- A* shortest path generation across a waypoint graph
+- Vehicle control:
+  - Steering via PWM (servo)
+  - Speed via I2C DAC / motor controller
+- RTK correction workflow (RTKLIB + NTRIP) to reach ~10 cm accuracy (lab setup)
+
+---
+
+## System overview
+
+### Pipeline (main autonomous run)
+1. **`src/f2_fetch.py`**  
+   Fetches target location from Firebase, finds the nearest mapped waypoint, saves it as the goal.
+2. **`src/f3_astr.py`**  
+   Runs A* over the waypoint graph, writes the computed route to `data/return_waypoints.json`.
+3. **`src/rtkcode.py`**  
+   Reads GNSS + heading, then follows the generated path and actuates steering + speed.
+
+### Waypoints workflow
+- **`src/gnss_nav.py`**: reads GNSS at high update rate (10 Hz) and supports collecting waypoints manually
+- **`src/new_distance.py`**: computes distances between consecutive waypoints to tune spacing / smoothness
+
+---
+
+## Repository structure
+```text
+src/       -> main scripts (fetch, plan, follow, waypoint tools)
+docs/      -> setup + architecture + RTK guide
+data/      -> waypoints and intermediate JSON files
+scripts/   -> convenience run scripts
