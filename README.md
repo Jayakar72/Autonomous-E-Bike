@@ -153,6 +153,10 @@ You can undersatnd more about the how i implemented PPC in the following file `s
 | `heading_nav()` | Computes the required steering angle based on the vehicle’s current heading and the target waypoint. | Steering adjustments to align the bike with the desired trajectory |
 | `goto()` |Manages movement between waypoints by adjusting steering and speed based on Pure Pursuit princciples.| Combines A* for path planning and Pure Pursuit for real-time path-following |
 
-## Ready to use 
+## Ready to use simulation of ppc
+
+This is a simulation code before testing on the ebike/ vehicle to test the logic of the pure pursuit controller. follow the steps to see an visual ppc simulation of your desired path.
+
+### Requirements 
 
 
