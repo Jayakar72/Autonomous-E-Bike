@@ -4,5 +4,5 @@
   <img src="src/assets/demo.gif" width="98%" />
 </p>
 
-<h4>This project was made as research for implementing quad-based autonomous bikes in the campus at IIT Hyderabad (TiHAN), This project is part of a smart autonomous campus </h4>
+<h4>This project was made as research for implementing quad-based autonomous bikes in the campus at IIT Hyderabad (TiHAN). This research is part of a smart autonomous campus </h4>
 
