@@ -126,4 +126,28 @@ Now to receive the corrections to the GNSS which is mounted on the ebike, please
 
 Our TOP608BT GNSS receiver is equipped with bluetooth, you can receive or communicate data with the GNSS via a phone too!!.
 
+## E-Bike Navigation
+### A Algortitjm (path planner) *
+A* is a graph-based pathfinding algorithm used for computing the optimal route from the start to the destination. It combines Dijkstra's algorithm (which ensures the shortest path) with heuristics for faster computations.
+
+How it Works:
+-	A* evaluates paths by considering two values for each node:
+-	g(n): The actual cost from the start to the current node.
+-	h(n): The heuristic estimate of the cost from the current node to the goal.
+-	The total cost, f(n) = g(n) + h(n), determines the priority of exploration.
+
+You can undersatnd more about the how i implemented A* in the following file `src\f3_astr.py`.
+
+### Pure Pursuit control (Path follower)
+so for the PPC, it's a geometric algorithm that calculated a steering angleo to follow a path by considering a "lookahead point" on the trajectory.
+
+For us the steering angle is a servo motor where 0 dgree tends to left and 180 dgree tends to right and 90 degree is where the steering is straight. This is a simple steering parameters.
+
+You can undersatnd more about the how i implemented A* in the following file `src\rtkcode.py`.
+
+### Key functions implemented
+
+
+
+
 
