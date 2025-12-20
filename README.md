@@ -76,7 +76,7 @@ This is the topology of setting up the RTK caster and client using NTRIP.
 <image src="assets/top.png" width="400">
 </div>
   
-By this setup i got 3D/GNSS/RTK Fixed position and under 10cm accuracy. Below is the result of GNSS accuracy using an open-source GPS client called PyGPSClient.
+<i> By this setup i got 3D/GNSS/RTK Fixed position and under 10cm accuracy while the bike's position is dynamic. Below is the result of GNSS accuracy using an open-source GPS client called PyGPSClient.</i>
 <div align="center">
 <image src="assets/rtkfixed.png" width="300">
 </div>
