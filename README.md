@@ -49,3 +49,7 @@ src/       -> main scripts (fetch, plan, follow, waypoint tools)
 docs/      -> setup + architecture + RTK guide
 data/      -> waypoints and intermediate JSON files
 scripts/   -> convenience run scripts
+```
+
+## Hardware stack
+<image src="assets/ebike.png" width="700">
