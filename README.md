@@ -168,15 +168,15 @@ You can modify the waypoints or collect new waypoints using this command
 ```
 python data\gnss_waypoints.py 
 ```
-This collects you waypoints as [latitudes, Longitudes] in a .txt file.
+This collects your waypoints as [latitudes, Longitudes] in a .txt file.
 
-### 
-Now you can run a simple PPC simulation using the below command (Make sure to place the collected waypoints in the file): 
+### Simulation
+Now you can run a simple PPC simulation using the command (Make sure to place the collected waypoints in the file): 
 ```
 python ebikeppc.py
 ```
 Sample simulation to understand the PPC control. You can experiment with this, develop your own steering logic to ur desired vehicle.
 <p float="center">
-  <img src="assets/demo.gif" width="98%" />
+  <img src="assets/PPC1.gif" width="70%" />
 </p>
 
