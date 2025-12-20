@@ -127,7 +127,7 @@ Now to receive the corrections to the GNSS which is mounted on the ebike, please
 Our TOP608BT GNSS receiver is equipped with bluetooth, you can receive or communicate data with the GNSS via a phone too!!.
 
 ## E-Bike Navigation
-### A Algortitjm (path planner) *
+### A Algortithm (path planner) *
 A* is a graph-based pathfinding algorithm used for computing the optimal route from the start to the destination. It combines Dijkstra's algorithm (which ensures the shortest path) with heuristics for faster computations.
 
 How it Works:
@@ -141,13 +141,18 @@ You can undersatnd more about the how i implemented A* in the following file `sr
 ### Pure Pursuit control (Path follower)
 so for the PPC, it's a geometric algorithm that calculated a steering angleo to follow a path by considering a "lookahead point" on the trajectory.
 
-For us the steering angle is a servo motor where 0 dgree tends to left and 180 dgree tends to right and 90 degree is where the steering is straight. This is a simple steering parameters.
+For us the steering angle is a servo motor where 0° tends to left and 180° tends to right and 90° is where the steering is straight. This is a simple steering parameters.
 
-You can undersatnd more about the how i implemented A* in the following file `src\rtkcode.py`.
+You can undersatnd more about the how i implemented PPC in the following file `src\rtkcode.py`.
 
 ### Key functions implemented
 
+| function | purpose | formulation |
+| --- | --- | --- |
+| `get_heading_distance()` | Calculates the heading and distance between the current position (GNSS data) and the next waypoint.| - Heading: Uses the inverse tangent of the relative coordinates. - Distance: Calculated using the Haversine formula for geodesic distances. |
+| `heading_nav()` | Computes the required steering angle based on the vehicle’s current heading and the target waypoint. | Steering adjustments to align the bike with the desired trajectory |
+| `goto()` |Manages movement between waypoints by adjusting steering and speed based on Pure Pursuit princciples.| Combines A* for path planning and Pure Pursuit for real-time path-following |
 
-
+## Ready to use 
 
 
